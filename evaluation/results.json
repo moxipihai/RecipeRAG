@@ -1,0 +1,1104 @@
+[
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "我记得有道川菜名字里有鱼，实际是里脊切丝和木耳胡萝卜一起炒的，怎么弄？",
+    "query": "我记得有道川菜名字里有鱼，实际是里脊切丝和木耳胡萝卜一起炒的，怎么弄？",
+    "target": "鱼香肉丝",
+    "results": [
+      "鱼香肉丝",
+      "糖醋里脊",
+      "手撕包菜"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "我记得有道川菜名字里有鱼，实际是里脊切丝和木耳胡萝卜一起炒的，怎么弄？",
+    "query": "鱼香肉丝 做法 里脊丝 木耳 胡萝卜",
+    "target": "鱼香肉丝",
+    "results": [
+      "鱼香肉丝",
+      "山西过油肉"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "我记得有道川菜名字里有鱼，实际是里脊切丝和木耳胡萝卜一起炒的，怎么弄？",
+    "query": "鱼香肉丝 做法 里脊丝 木耳 胡萝卜",
+    "target": "鱼香肉丝",
+    "results": [
+      "鱼香肉丝",
+      "山西过油肉"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "鸡肉切小块跟花生米和干辣椒一起炒，带点酸甜的那道川菜叫啥？",
+    "query": "鸡肉切小块跟花生米和干辣椒一起炒，带点酸甜的那道川菜叫啥？",
+    "target": "宫保鸡丁",
+    "results": [
+      "小米辣炒肉",
+      "老式锅包肉",
+      "豆角焖面",
+      "凉拌鸡丝"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "鸡肉切小块跟花生米和干辣椒一起炒，带点酸甜的那道川菜叫啥？",
+    "query": "宫保鸡丁 鸡肉 花生米 干辣椒 酸甜 川菜",
+    "target": "宫保鸡丁",
+    "results": [
+      "宫保鸡丁"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "鸡肉切小块跟花生米和干辣椒一起炒，带点酸甜的那道川菜叫啥？",
+    "query": "宫保鸡丁 鸡肉 花生米 干辣椒 酸甜 川菜",
+    "target": "宫保鸡丁",
+    "results": [
+      "宫保鸡丁"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "想做拿黑色甜汽水把翅中烧到收汁的那个，咋做？",
+    "query": "想做拿黑色甜汽水把翅中烧到收汁的那个，咋做？",
+    "target": "可乐鸡翅",
+    "results": [
+      "烤鸡翅",
+      "蒲烧茄子",
+      "可乐鸡翅",
+      "草莓冰淇淋"
+    ],
+    "rank": 3
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "想做拿黑色甜汽水把翅中烧到收汁的那个，咋做？",
+    "query": "可乐鸡翅 翅中 黑色甜汽水 收汁 做法",
+    "target": "可乐鸡翅",
+    "results": [
+      "可乐鸡翅"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "想做拿黑色甜汽水把翅中烧到收汁的那个，咋做？",
+    "query": "可乐鸡翅 翅中 黑色甜汽水 收汁 做法",
+    "target": "可乐鸡翅",
+    "results": [
+      "可乐鸡翅"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "小排想吃酸酸甜甜挂着亮汁的那种，该怎么烧？",
+    "query": "小排想吃酸酸甜甜挂着亮汁的那种，该怎么烧？",
+    "target": "糖醋排骨",
+    "results": [
+      "罗宋汤",
+      "西红柿鸡蛋挂面",
+      "羊排焖面",
+      "蒲烧茄子",
+      "牛排"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "小排想吃酸酸甜甜挂着亮汁的那种，该怎么烧？",
+    "query": "糖醋小排 酸甜 挂汁 做法",
+    "target": "糖醋排骨",
+    "results": [
+      "糖醋汁",
+      "糖醋里脊",
+      "咖喱炒蟹"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "小排想吃酸酸甜甜挂着亮汁的那种，该怎么烧？",
+    "query": "糖醋排骨 酸甜 挂汁 做法",
+    "target": "糖醋排骨",
+    "results": [
+      "糖醋排骨",
+      "咖喱炒蟹",
+      "酱拌荞麦面"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "松花蛋和精瘦猪肉切碎放大米里熬的那种咸粥怎么煮？",
+    "query": "松花蛋和精瘦猪肉切碎放大米里熬的那种咸粥怎么煮？",
+    "target": "皮蛋瘦肉粥",
+    "results": [
+      "皮蛋瘦肉粥",
+      "西红柿鸡蛋挂面",
+      "米粥"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "松花蛋和精瘦猪肉切碎放大米里熬的那种咸粥怎么煮？",
+    "query": "皮蛋瘦肉粥 做法 松花蛋 精瘦猪肉 大米 咸粥",
+    "target": "皮蛋瘦肉粥",
+    "results": [
+      "皮蛋瘦肉粥"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "松花蛋和精瘦猪肉切碎放大米里熬的那种咸粥怎么煮？",
+    "query": "皮蛋瘦肉粥 做法 松花蛋 精瘦猪肉 大米 咸粥",
+    "target": "皮蛋瘦肉粥",
+    "results": [
+      "皮蛋瘦肉粥"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "家里有鲜面条和四季豆，想把面铺在菜上盖锅盖一起焖熟，怎么做？",
+    "query": "家里有鲜面条和四季豆，想把面铺在菜上盖锅盖一起焖熟，怎么做？",
+    "target": "豆角焖面",
+    "results": [
+      "豆角焖面",
+      "蒸卤面",
+      "西红柿鸡蛋挂面",
+      "榄菜肉末四季豆"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "家里有鲜面条和四季豆，想把面铺在菜上盖锅盖一起焖熟，怎么做？",
+    "query": "豆角焖面 鲜面条 四季豆 铺在菜上 盖锅盖焖熟 做法",
+    "target": "豆角焖面",
+    "results": [
+      "豆角焖面",
+      "羊排焖面"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "家里有鲜面条和四季豆，想把面铺在菜上盖锅盖一起焖熟，怎么做？",
+    "query": "豆角焖面 鲜面条 四季豆 铺在菜上 盖锅盖焖熟 做法",
+    "target": "豆角焖面",
+    "results": [
+      "豆角焖面",
+      "羊排焖面"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "马铃薯切细丝，用醋和辣椒快炒的家常菜怎么做？",
+    "query": "马铃薯切细丝，用醋和辣椒快炒的家常菜怎么做？",
+    "target": "酸辣土豆丝",
+    "results": [
+      "酸辣土豆丝",
+      "西红柿鸡蛋挂面",
+      "凉拌鸡丝",
+      "蒜苔炒肉末",
+      "卤菜"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "马铃薯切细丝，用醋和辣椒快炒的家常菜怎么做？",
+    "query": "酸辣土豆丝 做法",
+    "target": "酸辣土豆丝",
+    "results": [
+      "酸辣土豆丝"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "马铃薯切细丝，用醋和辣椒快炒的家常菜怎么做？",
+    "query": "酸辣土豆丝 做法",
+    "target": "酸辣土豆丝",
+    "results": [
+      "酸辣土豆丝"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "想拿青瓜做道不用开火的蒜味凉菜，要放多少醋？",
+    "query": "想拿青瓜做道不用开火的蒜味凉菜，要放多少醋？",
+    "target": "凉拌黄瓜",
+    "results": [
+      "卤菜",
+      "酸辣蕨根粉",
+      "炒青菜",
+      "西红柿鸡蛋挂面",
+      "凉拌黄瓜"
+    ],
+    "rank": 5
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "想拿青瓜做道不用开火的蒜味凉菜，要放多少醋？",
+    "query": "青瓜 蒜味 凉菜 不用开火 醋 用量",
+    "target": "凉拌黄瓜",
+    "results": [
+      "凉拌黄瓜",
+      "速冻水饺",
+      "卤菜",
+      "手工水饺"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "想拿青瓜做道不用开火的蒜味凉菜，要放多少醋？",
+    "query": "青瓜 蒜味 凉菜 不用开火 醋 用量",
+    "target": "凉拌黄瓜",
+    "results": [
+      "凉拌黄瓜",
+      "速冻水饺",
+      "卤菜",
+      "手工水饺"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "番茄跟带筋的牛肚腩慢炖，汤汁酸甜能拌饭的那道怎么做？",
+    "query": "番茄跟带筋的牛肚腩慢炖，汤汁酸甜能拌饭的那道怎么做？",
+    "target": "西红柿牛腩",
+    "results": [
+      "西红柿牛腩",
+      "西红柿鸡蛋挂面",
+      "空气炸锅照烧鸡饭"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "番茄跟带筋的牛肚腩慢炖，汤汁酸甜能拌饭的那道怎么做？",
+    "query": "番茄炖牛腩 带筋牛肚腩 慢炖 酸甜汤汁 拌饭 做法",
+    "target": "西红柿牛腩",
+    "results": [
+      "西红柿牛腩",
+      "日式肥牛丼饭",
+      "柱候牛腩",
+      "韩式拌饭"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "番茄跟带筋的牛肚腩慢炖，汤汁酸甜能拌饭的那道怎么做？",
+    "query": "西红柿牛腩 带筋牛肚腩 慢炖 酸甜汤汁 拌饭 做法",
+    "target": "西红柿牛腩",
+    "results": [
+      "西红柿牛腩",
+      "日式肥牛丼饭",
+      "柱候牛腩",
+      "韩式拌饭"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "raw",
+    "question": "一个人想吃嫩滑的水蒸蛋，只有微波炉，怎么弄？",
+    "query": "一个人想吃嫩滑的水蒸蛋，只有微波炉，怎么弄？",
+    "target": "微波炉鸡蛋羹",
+    "results": [
+      "微波炉鸡蛋羹",
+      "姜葱捞鸡",
+      "微波炉荷包蛋",
+      "鸡蛋羹"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite",
+    "question": "一个人想吃嫩滑的水蒸蛋，只有微波炉，怎么弄？",
+    "query": "微波炉 水蒸蛋 嫩滑 一人份",
+    "target": "微波炉鸡蛋羹",
+    "results": [
+      "微波炉鸡蛋羹",
+      "姜葱捞鸡",
+      "水煮肉片"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "fuzzy",
+    "stage": "rewrite+alias",
+    "question": "一个人想吃嫩滑的水蒸蛋，只有微波炉，怎么弄？",
+    "query": "微波炉 水蒸蛋 嫩滑 一人份",
+    "target": "微波炉鸡蛋羹",
+    "results": [
+      "微波炉鸡蛋羹",
+      "姜葱捞鸡",
+      "水煮肉片"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "raw",
+    "question": "西红柿炒鸡蛋一份用几个鸡蛋？",
+    "query": "西红柿炒鸡蛋一份用几个鸡蛋？",
+    "target": "西红柿炒鸡蛋",
+    "results": [
+      "西红柿炒鸡蛋",
+      "西红柿鸡蛋挂面",
+      "西葫芦炒鸡蛋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "rewrite",
+    "question": "西红柿炒鸡蛋一份用几个鸡蛋？",
+    "query": "西红柿炒鸡蛋 一份 鸡蛋用量",
+    "target": "西红柿炒鸡蛋",
+    "results": [
+      "西红柿炒鸡蛋",
+      "西葫芦炒鸡蛋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "rewrite+alias",
+    "question": "西红柿炒鸡蛋一份用几个鸡蛋？",
+    "query": "西红柿炒鸡蛋 一份 鸡蛋用量",
+    "target": "西红柿炒鸡蛋",
+    "results": [
+      "西红柿炒鸡蛋",
+      "西葫芦炒鸡蛋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "raw",
+    "question": "可乐鸡翅怎么做？",
+    "query": "可乐鸡翅怎么做？",
+    "target": "可乐鸡翅",
+    "results": [
+      "可乐鸡翅",
+      "西红柿鸡蛋挂面"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "rewrite",
+    "question": "可乐鸡翅怎么做？",
+    "query": "可乐鸡翅 做法",
+    "target": "可乐鸡翅",
+    "results": [
+      "可乐鸡翅"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "explicit",
+    "stage": "rewrite+alias",
+    "question": "可乐鸡翅怎么做？",
+    "query": "可乐鸡翅 做法",
+    "target": "可乐鸡翅",
+    "results": [
+      "可乐鸡翅"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "鲈鱼整条上锅蒸多久",
+    "query": "鲈鱼整条上锅蒸多久",
+    "target": "清蒸鲈鱼",
+    "results": [
+      "清蒸鲈鱼"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "鲜虾只想用开水烫熟蘸着吃",
+    "query": "鲜虾只想用开水烫熟蘸着吃",
+    "target": "白灼虾",
+    "results": [
+      "白灼虾",
+      "炸薯条",
+      "黄油煎虾",
+      "微波炉蛋糕"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "螃蟹想做成带咖喱味的下饭菜",
+    "query": "螃蟹想做成带咖喱味的下饭菜",
+    "target": "咖喱炒蟹",
+    "results": [
+      "咖喱炒蟹",
+      "咖喱肥牛",
+      "肉饼炖蛋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "海参和大葱一起烧的步骤",
+    "query": "海参和大葱一起烧的步骤",
+    "target": "葱烧海参",
+    "results": [
+      "葱烧海参"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "黄油大蒜配虾仁怎么煎",
+    "query": "黄油大蒜配虾仁怎么煎",
+    "target": "蒜香黄油虾",
+    "results": [
+      "蒜香黄油虾",
+      "黄油煎虾"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "茶水和香料能拿来煮鸡蛋吗",
+    "query": "茶水和香料能拿来煮鸡蛋吗",
+    "target": "茶叶蛋",
+    "results": [
+      "茶叶蛋",
+      "勾芡香菇汤",
+      "杨枝甘露"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "水煮鸡蛋怎么控制蛋黄半凝固",
+    "query": "水煮鸡蛋怎么控制蛋黄半凝固",
+    "target": "溏心蛋",
+    "results": [
+      "溏心蛋",
+      "完美水煮蛋",
+      "美式炒蛋",
+      "包菜炒鸡蛋粉丝",
+      "温泉蛋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "早上用奶煮麦片要多久",
+    "query": "早上用奶煮麦片要多久",
+    "target": "牛奶燕麦",
+    "results": [
+      "牛奶燕麦",
+      "蒸花卷",
+      "燕麦鸡蛋饼",
+      "微波炉蛋糕"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "不用烤箱能用微波炉做小蛋糕吗",
+    "query": "不用烤箱能用微波炉做小蛋糕吗",
+    "target": "微波炉蛋糕",
+    "results": [
+      "微波炉蛋糕",
+      "魔芋蛋糕"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "麦片和蛋液混合能做成早餐饼吗",
+    "query": "麦片和蛋液混合能做成早餐饼吗",
+    "target": "燕麦鸡蛋饼",
+    "results": [
+      "燕麦鸡蛋饼",
+      "微波炉蛋糕"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "热油浇辣椒面做蘸料要注意什么",
+    "query": "热油浇辣椒面做蘸料要注意什么",
+    "target": "油泼辣子",
+    "results": [
+      "热干面",
+      "蒜香酱油",
+      "油泼辣子",
+      "白灼虾"
+    ],
+    "rank": 3
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "鲜草莓想熬成果酱抹面包",
+    "query": "鲜草莓想熬成果酱抹面包",
+    "target": "草莓酱",
+    "results": [
+      "草莓酱",
+      "草莓冰淇淋"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "想把牛奶做成外酥里嫩的油炸甜点",
+    "query": "想把牛奶做成外酥里嫩的油炸甜点",
+    "target": "炸鲜奶",
+    "results": [
+      "炸鲜奶",
+      "油酥",
+      "芝麻烧饼"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "用现成挞皮做甜点温度怎么调",
+    "query": "用现成挞皮做甜点温度怎么调",
+    "target": "烤蛋挞",
+    "results": [
+      "懒人蛋挞",
+      "烤蛋挞",
+      "咖喱炒蟹"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "夹心饼干碎加奶油冻成冰品",
+    "query": "夹心饼干碎加奶油冻成冰品",
+    "target": "奥利奥冰淇淋",
+    "results": [
+      "雪花酥",
+      "奶油蘑菇汤",
+      "菠萝咖啡特调",
+      "酸奶意式奶冻"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "芒果西米和柚子能做什么港式甜品",
+    "query": "芒果西米和柚子能做什么港式甜品",
+    "target": "杨枝甘露",
+    "results": [
+      "杨枝甘露",
+      "葱油桂鱼",
+      "提拉米苏",
+      "泰国手标红茶"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "用乌梅煮夏天喝的解暑饮料",
+    "query": "用乌梅煮夏天喝的解暑饮料",
+    "target": "酸梅汤",
+    "results": [
+      "酸梅汤",
+      "B52轰炸机",
+      "蔗糖糖浆"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "茶叶和牛奶怎么配成热饮",
+    "query": "茶叶和牛奶怎么配成热饮",
+    "target": "奶茶",
+    "results": [
+      "奶茶",
+      "咖喱炒蟹",
+      "玛格丽特饼干"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "新鲜柠檬切片泡水怎么调味",
+    "query": "新鲜柠檬切片泡水怎么调味",
+    "target": "柠檬水",
+    "results": [
+      "可乐桶",
+      "金汤力",
+      "柠檬水",
+      "咖喱炒蟹"
+    ],
+    "rank": 3
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "糯米加酒曲如何发酵成甜酒",
+    "query": "糯米加酒曲如何发酵成甜酒",
+    "target": "酒酿醪糟",
+    "results": [
+      "酒酿醪糟"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "五花肉大白菜和粉条一锅炖",
+    "query": "五花肉大白菜和粉条一锅炖",
+    "target": "白菜猪肉炖粉条",
+    "results": [
+      "白菜猪肉炖粉条",
+      "鲤鱼炖白菜"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "裹米粉的五花肉要蒸多久",
+    "query": "裹米粉的五花肉要蒸多久",
+    "target": "粉蒸肉",
+    "results": [
+      "粉蒸肉",
+      "湘祁米夫鸭"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "炒粉丝上粘着肉末的川菜叫什么",
+    "query": "炒粉丝上粘着肉末的川菜叫什么",
+    "target": "蚂蚁上树",
+    "results": [
+      "蒜苔炒肉末",
+      "蚂蚁上树",
+      "香干肉丝",
+      "葱油桂鱼"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "煮过的五花肉切片再炒的川菜",
+    "query": "煮过的五花肉切片再炒的川菜",
+    "target": "回锅肉",
+    "results": [
+      "小炒肉",
+      "回锅肉",
+      "香煎五花肉",
+      "南派红烧肉"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "五花肉垫着梅干菜蒸完倒扣",
+    "query": "五花肉垫着梅干菜蒸完倒扣",
+    "target": "梅菜扣肉",
+    "results": [
+      "梅菜扣肉",
+      "香煎五花肉"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "想吃铺满辣椒的川味水煮牛肉片",
+    "query": "想吃铺满辣椒的川味水煮牛肉片",
+    "target": "水煮牛肉",
+    "results": [
+      "水煮肉片",
+      "水煮牛肉"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "鸡块加土豆和皮带面那道新疆菜",
+    "query": "鸡块加土豆和皮带面那道新疆菜",
+    "target": "新疆大盘鸡",
+    "results": [
+      "新疆大盘鸡",
+      "贵州辣子鸡"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "用一罐啤酒焖鸭子怎么做",
+    "query": "用一罐啤酒焖鸭子怎么做",
+    "target": "啤酒鸭",
+    "results": [
+      "啤酒鸭",
+      "乡村啤酒鸭",
+      "血浆鸭",
+      "咖喱炒蟹"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "牛肉切成长条用黑胡椒炒怎么腌",
+    "query": "牛肉切成长条用黑胡椒炒怎么腌",
+    "target": "黑椒牛柳",
+    "results": [
+      "尖椒炒牛肉",
+      "黑椒牛柳",
+      "孜然牛肉",
+      "罗宋汤"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "马铃薯配猪肋骨炖一锅",
+    "query": "马铃薯配猪肋骨炖一锅",
+    "target": "土豆炖排骨",
+    "results": [
+      "茄子炖土豆",
+      "土豆炖排骨",
+      "鲤鱼炖白菜",
+      "鳊鱼炖豆腐"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "干紫菜和打散的鸡蛋怎么煮汤",
+    "query": "干紫菜和打散的鸡蛋怎么煮汤",
+    "target": "紫菜蛋花汤",
+    "results": [
+      "紫菜蛋花汤",
+      "番茄牛肉蛋花汤"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "甜玉米和猪骨煲汤需要多久",
+    "query": "甜玉米和猪骨煲汤需要多久",
+    "target": "玉米排骨汤",
+    "results": [
+      "玉米排骨汤",
+      "陈皮排骨汤",
+      "陈皮排骨汤"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "西餐厅那种加奶油的白色菌菇浓汤",
+    "query": "西餐厅那种加奶油的白色菌菇浓汤",
+    "target": "奶油蘑菇汤",
+    "results": [
+      "奶油蘑菇汤",
+      "菌菇炖乳鸽"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "白木耳和莲子加米怎么煮",
+    "query": "白木耳和莲子加米怎么煮",
+    "target": "银耳莲子粥",
+    "results": [
+      "银耳莲子粥",
+      "西红柿鸡蛋挂面",
+      "咖喱炒蟹"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "想喝番茄牛肉蔬菜熬的俄式汤",
+    "query": "想喝番茄牛肉蔬菜熬的俄式汤",
+    "target": "罗宋汤",
+    "results": [
+      "番茄牛肉蛋花汤",
+      "罗宋汤"
+    ],
+    "rank": 2
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "武汉早餐芝麻酱拌的碱面",
+    "query": "武汉早餐芝麻酱拌的碱面",
+    "target": "热干面",
+    "results": [
+      "麻油拌面",
+      "韩式拌饭",
+      "芹菜拌茶树菇"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "小葱熬油后怎么拌面条",
+    "query": "小葱熬油后怎么拌面条",
+    "target": "葱油拌面",
+    "results": [
+      "葱油拌面",
+      "西红柿鸡蛋挂面",
+      "河南蒸面条"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "用一层蛋皮裹住米饭怎么做",
+    "query": "用一层蛋皮裹住米饭怎么做",
+    "target": "蛋包饭",
+    "results": [
+      "蛋包饭",
+      "皮蛋瘦肉粥",
+      "肉蛋盖饭",
+      "咖喱炒蟹"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "想烙韭菜鸡蛋馅的半圆面饼",
+    "query": "想烙韭菜鸡蛋馅的半圆面饼",
+    "target": "韭菜盒子",
+    "results": [
+      "韭菜盒子",
+      "中式馅饼",
+      "手工水饺"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "日式洋葱肥牛盖浇饭的汁怎么调",
+    "query": "日式洋葱肥牛盖浇饭的汁怎么调",
+    "target": "日式肥牛丼饭",
+    "results": [
+      "日式肥牛丼饭"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "电饭锅能把三文鱼和米饭一起焖吗",
+    "query": "电饭锅能把三文鱼和米饭一起焖吗",
+    "target": "电饭煲三文鱼炊饭",
+    "results": [
+      "电饭煲三文鱼炊饭",
+      "火腿饭团"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "只有微波炉怎么做广式香肠焖饭",
+    "query": "只有微波炉怎么做广式香肠焖饭",
+    "target": "微波炉腊肠煲仔饭",
+    "results": [
+      "微波炉腊肠煲仔饭",
+      "咖喱炒蟹",
+      "微波炉鸡蛋羹"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "茄子土豆青椒一起炒的东北菜",
+    "query": "茄子土豆青椒一起炒的东北菜",
+    "target": "地三鲜",
+    "results": [
+      "茄子炖土豆",
+      "炒茄子",
+      "青椒土豆炒肉"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "卷心菜不用刀切直接撕开爆炒",
+    "query": "卷心菜不用刀切直接撕开爆炒",
+    "target": "手撕包菜",
+    "results": [
+      "白灼菜心",
+      "咖喱肥牛",
+      "手撕包菜",
+      "炒方便面",
+      "蒜蓉空心菜"
+    ],
+    "rank": 3
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "绿花椰菜配蒜末怎么炒",
+    "query": "绿花椰菜配蒜末怎么炒",
+    "target": "蒜蓉西兰花",
+    "results": [
+      "蒜苔炒肉末",
+      "炒青菜",
+      "清炒花菜",
+      "咖喱炒蟹"
+    ],
+    "rank": 0
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "松子仁和甜玉米粒炒在一起",
+    "query": "松子仁和甜玉米粒炒在一起",
+    "target": "松仁玉米",
+    "results": [
+      "松仁玉米",
+      "洋葱炒猪肉",
+      "椒盐玉米"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "整根青椒表面煎皱起泡的菜",
+    "query": "整根青椒表面煎皱起泡的菜",
+    "target": "虎皮青椒",
+    "results": [
+      "虎皮青椒",
+      "香煎翘嘴鱼",
+      "手抓饼"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "怎样用糖浆让薯块拉出长丝",
+    "query": "怎样用糖浆让薯块拉出长丝",
+    "target": "拔丝土豆",
+    "results": [
+      "拔丝土豆",
+      "草莓冰淇淋",
+      "炸薯条",
+      "金菲士",
+      "蚂蚁上树"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "泡发好的黑木耳想做凉菜",
+    "query": "泡发好的黑木耳想做凉菜",
+    "target": "凉拌木耳",
+    "results": [
+      "凉拌木耳",
+      "葱烧海参",
+      "酸辣蕨根粉"
+    ],
+    "rank": 1
+  },
+  {
+    "group": "extra",
+    "stage": "offline",
+    "question": "生菜焯水浇蚝油汁怎么做",
+    "query": "生菜焯水浇蚝油汁怎么做",
+    "target": "蚝油生菜",
+    "results": [
+      "蚝油生菜",
+      "蒲烧茄子"
+    ],
+    "rank": 1
+  }
+]

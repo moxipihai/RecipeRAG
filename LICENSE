@@ -1,0 +1,28 @@
+RecipeRAG — attribution and scope
+
+This repository is a learning project by moxipihai.
+
+Course-derived material is shared under Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International, following
+the notice in Datawhale's All-in-RAG:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+https://github.com/datawhalechina/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605
+
+Changes include a standalone retrieval implementation, ONNX inference,
+alias handling, Streamlit pages and local evaluation tooling.
+No additional blanket license is granted for original code.
+
+The following assets are retrieved separately, not distributed as
+a bundled dataset or model. Their respective authors retain their rights.
+
+Recipe material and screenshot excerpt: HowToCook contributors
+https://github.com/Anduin2017/HowToCook
+Snapshot used by scripts/prepare.py:
+https://github.com/moxipihai/all-in-rag/tree/df20779771cedf72f74f2c2d83a8a706fe23a605/data/C8/cook
+
+Embedding model: BAAI/bge-small-zh-v1.5
+https://huggingface.co/BAAI/bge-small-zh-v1.5
+ONNX conversion: Xenova/bge-small-zh-v1.5
+https://huggingface.co/Xenova/bge-small-zh-v1.5
+
+Third-party packages are governed by their own licenses.
