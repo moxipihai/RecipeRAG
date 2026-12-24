@@ -28,7 +28,7 @@ def kitchen():
         f"{len(data.documents)} 份菜谱 · {len(data.chunks)} 个标题分块 · BGE + BM25 双路检索"
     )
     saved = local_key()
-    online = st.sidebar.checkbox("启用 DeepSeek", False)
+    online = st.sidebar.checkbox("启用 DeepSeek", bool(saved))
     if online:
         st.sidebar.warning("问题和检索到的菜谱将发送至 DeepSeek，可能产生费用。")
         model = st.sidebar.text_input("模型名称", MODEL)

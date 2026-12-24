@@ -48,9 +48,23 @@ python -m streamlit run app.py
 
 打开 [本机页面](http://127.0.0.1:8501)。首次构建会在 CPU 上计算向量，后续启动复用本机缓存。试着输入 **糖醋小排 酸甜 挂汁 做法**，查看两列排名。切换到文档问答，使用自带示例提问「蓝莓酱用了多少克蓝莓？」。
 
+### Windows 双击运行
+
+首次安装时先完成上面安装依赖和准备资源的步骤。使用已有的 `.venv` 升级时，在该虚拟环境中重新执行 `python -m pip install -r requirements.txt`。准备好后，以下脚本可以替代手动运行 Streamlit。
+
+| 脚本 | 用途 |
+| --- | --- |
+| `启动RecipeRAG.cmd` | 启动服务并打开本机页面。再次双击会复用当前实例。 |
+| `停止RecipeRAG.cmd` | 核对进程创建时间、命令和工作目录，只停止当前目录脚本启动的服务。 |
+| `配置DeepSeek.cmd` | 可选。通过 Windows 当前账户加密保存密钥，保存后刷新页面。 |
+
+配置保存在 `%LOCALAPPDATA%\RecipeRAG\deepseek.dpapi`，不进入 Git。读取时优先使用环境变量或 `.env` 的非空值。若 8501 已被其他程序占用，脚本会提示并退出。手动启动的服务请回原终端按 Ctrl+C 停止。启动日志位于 `.cache/server.log`。
+
+[查看历史实验、复测明细和 Windows 实测](evaluation/history/README.md)
+
 ### 可选在线生成
 
-在侧栏开启 DeepSeek，输入自己的密钥，或将 `.env.example` 复制成 `.env` 后填写 `DEEPSEEK_API_KEY` 并重启。默认模型为 `deepseek-flash`。在线请求会将问题与命中内容发送给 DeepSeek，可能产生费用。不要发送敏感资料。请仅在可信本机环境运行，应用没有多用户鉴权。
+菜谱页检测到已保存的密钥时默认开启在线生成，可在侧栏关闭。文档页每次进入时默认离线。也可以在侧栏临时输入自己的密钥，或将 `.env.example` 复制成 `.env` 后填写 `DEEPSEEK_API_KEY` 并重启。默认模型为 `deepseek-flash`。在线请求会将问题与命中内容发送给 DeepSeek，可能产生费用。不要发送敏感资料。请仅在可信本机环境运行，应用没有多用户鉴权。
 
 ## 实测检索表现
 
